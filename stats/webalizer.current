@@ -1,0 +1,666 @@
+# Webalizer V2.23-08 Incremental Data - 12/03/2026 03:10:11
+2026 12 3 3 10 11
+195 117 115 41 18 34 6998242 72 31 0
+7 1 56 1 3
+38 15 472842 16 19 9
+145 99 6373718 94 48 19
+12 3 151682 7 5 3
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+0 0 0 0 0 0
+7 2 53292 2
+38 12 279051 18
+20 5 161354 19
+1 1 81866 0
+17 16 1877796 1
+15 14 911904 2
+8 3 99284 6
+0 0 0 0
+3 1 31469 2
+0 0 0 0
+0 0 0 0
+56 54 3067990 1
+3 0 3570 3
+3 2 56501 3
+0 0 0 0
+2 1 65762 0
+0 0 0 0
+2 1 28369 2
+5 2 206673 2
+10 1 38892 7
+0 0 0 0
+0 0 0 0
+3 1 6101 2
+2 1 28368 2
+2
+0
+0
+117
+0
+0
+0
+0
+0
+0
+0
+41
+0
+0
+0
+0
+0
+0
+0
+0
+3
+32
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+# -urls- 
+/images/company-images/company-logo6.png
+0 1 0 6769 0 0
+/css/font-awesome.min.css
+0 3 0 93000 0 0
+/images/company-images/company-logo1.png
+0 1 0 5006 0 0
+/js/jquery.1.8.3.min.js
+0 3 0 280911 0 0
+/js/lightbox.min.js
+0 3 0 4875 0 0
+/images/gallery-images/gallery-image-1.jpg
+0 2 0 125326 0 0
+/images/family.jpg
+0 2 0 2497046 0 0
+/images/gallery-images/gallery-image-3.jpg
+0 3 0 436431 0 0
+/images/gallery-images/gallery-image-6.jpg
+0 2 0 125344 0 0
+/images/company-images/company-logo8.png
+0 1 0 6832 0 0
+/images/favicon.ico
+0 1 0 15406 0 0
+/images/logo-2.png
+0 2 0 41170 0 0
+/images/logo.png
+0 2 0 41170 0 0
+/css/namari-color.css
+0 3 0 19857 0 0
+/images/company-images/company-logo7.png
+0 1 0 6095 0 0
+/css/animate.css
+0 3 0 213324 0 0
+/fonts/fontawesome-webfont.woff2
+0 1 0 77160 0 0
+/images/company-images/company-logo2.png
+0 1 0 7084 0 0
+/images/user-images/theo.jpg
+0 2 0 763802 0 0
+/js/jquery.scrollUp.min.js
+0 4 0 8092 0 0
+/css/style.css
+0 3 0 140292 0 0
+/js/featherlight.min.js
+0 4 0 30056 0 0
+/js/jquery.enllax.min.js
+0 3 0 4692 0 0
+/images/company-images/company-logo4.png
+0 2 0 10616 0 0
+/js/jquery.easing.min.js
+0 3 0 10575 0 0
+/images/user-images/stella.jpg
+0 2 0 230308 0 0
+/images/gallery-images/gallery-image-5.jpg
+0 3 0 245598 0 0
+/images/company-images/company-logo3.png
+0 2 0 10926 0 0
+/js/featherlight.gallery.min.js
+0 4 0 11872 0 0
+/images/company-images/company-logo9.png
+0 3 0 16815 0 0
+/images/company-images/company-logo5.png
+0 2 2319365303280693872 10818 0 0
+/
+0 21 0 590772 23 0
+/js/images-loaded.min.js
+0 3 0 20679 0 0
+/js/site.js
+0 3 0 5028 0 0
+/images/gallery-images/gallery-image-2.jpg
+0 3 0 164289 0 0
+/js/jquery.waypoints.min.js
+0 3 0 26505 0 0
+/images/gallery-images/gallery-image-4.jpg
+0 2 0 72228 0 0
+/js/wow.min.js
+0 3 0 25278 0 0
+/js/jquery.stickyNavbar.min.js
+0 3 0 10662 0 0
+/images/ecg.jpg
+0 2 3759996818586626391 26686 0 0
+/images/user-images/ines.jpg
+0 2 0 440278 0 0
+# End Of Table - urls
+# -sites- (monthly)
+92.222.104.195
+0 1 1 8835 0 0
+-
+216.73.216.221
+0 2 1 31222 1 1796177664
+/
+51.89.69.33
+0 1 1 6893 0 0
+-
+176.31.139.18
+0 1 1 62672 0 0
+-
+54.37.118.69
+0 1 1 3554 0 0
+-
+51.89.71.148
+0 1 1 5409 0 0
+-
+40.77.167.85
+0 1 0 3090 0 0
+-
+66.249.81.163
+0 1 0 3090 0 0
+-
+92.222.108.110
+0 1 1 145477 0 0
+-
+188.213.202.113
+0 2 0 496 1 1796162877
+-
+162.120.188.253
+0 1 1 28132 1 1796238185
+/
+114.119.139.128
+0 1 0 237 1 1796175604
+/
+92.222.104.216
+0 1 0 3090 0 0
+-
+92.222.108.114
+0 1 1 1676 0 0
+-
+51.89.74.195
+0 1 1 7514 0 0
+-
+88.198.230.171
+0 2 1 28369 1 1796191854
+/
+173.239.240.156
+0 5 0 1243 1 1796154819
+-
+51.89.38.136
+0 1 1 20585 0 0
+-
+51.89.69.32
+0 2 2 124637 0 0
+-
+198.244.240.219
+0 1 0 3090 0 0
+-
+5.39.1.231
+0 1 1 81866 0 0
+-
+5.39.109.164
+0 1 1 1248523 0 0
+-
+94.23.188.195
+0 1 1 5409 0 0
+-
+172.71.172.110
+0 2 0 6180 0 0
+-
+66.249.66.1
+0 1 1 62663 0 0
+-
+51.89.83.55
+0 1 1 1676 0 0
+-
+52.167.144.193
+0 1 0 3090 0 0
+-
+51.89.83.56
+0 1 1 71108 0 0
+-
+168.100.149.217
+0 1 0 3090 0 0
+-
+176.31.139.16
+0 1 1 7514 0 0
+-
+66.249.66.160
+0 1 0 247 0 0
+-
+51.68.247.217
+0 1 1 3525 0 0
+-
+5.39.1.234
+0 1 1 20585 0 0
+-
+51.75.236.131
+0 1 1 7084 0 0
+-
+66.249.67.65
+0 1 0 3090 0 0
+-
+81.217.228.91
+0 2 1 28369 1 1796147203
+/
+94.23.188.216
+0 1 1 5605 0 0
+-
+40.77.167.50
+0 1 1 5605 0 0
+-
+51.210.16.121
+0 1 0 227 1 1796215785
+/
+37.59.204.157
+0 1 1 31000 0 0
+-
+37.59.204.145
+0 1 1 115154 0 0
+-
+92.222.108.118
+0 1 1 6769 0 0
+-
+51.68.247.215
+0 1 1 2968 0 0
+-
+5.39.109.171
+0 1 1 381901 0 0
+-
+5.39.109.187
+0 1 1 54763 0 0
+-
+173.239.240.167
+0 1 0 3090 1 1796154821
+-
+114.119.150.28
+0 2 1 28369 1 1796189955
+/
+193.235.22.61
+0 1 1 28132 1 1796192643
+/
+40.77.167.79
+0 1 0 3090 0 0
+-
+5.39.1.226
+0 1 1 20585 0 0
+-
+66.249.66.2
+0 1 0 3090 0 0
+-
+51.89.38.133
+0 1 1 1248523 0 0
+-
+92.222.108.126
+0 1 1 5006 0 0
+-
+51.89.69.35
+0 1 1 5605 0 0
+-
+51.89.71.156
+0 1 1 46764 0 0
+-
+51.75.236.141
+0 1 1 36114 0 0
+-
+51.89.74.202
+0 1 1 115154 0 0
+-
+66.249.67.69
+0 3 3 262912 0 0
+-
+92.222.104.213
+0 1 1 71108 0 0
+-
+5.39.109.163
+0 1 1 6893 0 0
+-
+208.110.72.98
+0 3 2 43775 1 1796170360
+/
+51.89.39.62
+0 1 1 1625 0 0
+-
+51.75.236.135
+0 1 1 8426 0 0
+-
+5.39.1.229
+0 1 1 6832 0 0
+-
+51.89.74.199
+0 1 1 381901 0 0
+-
+123.129.65.238
+0 12 1 45036 1 1796177615
+-
+58.136.58.43
+0 2 1 28369 1 1796130223
+/
+178.73.241.171
+0 1 0 236 1 1796192643
+/
+45.157.112.54
+0 1 0 227 1 1796263421
+/
+51.68.247.210
+0 1 1 1625 0 0
+-
+54.37.118.67
+0 1 1 46764 0 0
+-
+147.185.132.100
+0 1 1 28132 1 1796219470
+/
+47.128.53.124
+0 1 1 28132 1 1796114227
+/
+202.89.76.175
+0 2 0 3343 1 1796128442
+-
+83.56.129.114
+0 1 0 3090 0 0
+-
+172.71.172.71
+0 1 0 248 0 0
+-
+51.89.69.97
+0 1 1 2023 0 0
+-
+198.235.24.55
+0 1 1 28132 1 1796175467
+/
+51.89.38.137
+0 1 1 81866 0 0
+-
+51.89.69.41
+0 2 2 152096 0 0
+-
+49.47.11.160
+0 2 0 3343 1 1796107497
+-
+172.71.172.142
+0 1 0 246 0 0
+-
+51.89.39.52
+0 1 1 5308 0 0
+-
+37.59.204.140
+0 1 1 13343 0 0
+-
+66.249.67.64
+0 1 0 3090 0 0
+-
+51.89.74.206
+0 1 1 220139 0 0
+-
+92.222.108.108
+0 1 1 28132 1 1796209436
+/
+66.249.66.192
+0 1 1 81866 0 0
+-
+94.23.188.200
+0 1 1 6619 0 0
+-
+51.89.69.96
+0 1 1 2968 0 0
+-
+51.75.236.153
+0 1 1 220139 0 0
+-
+136.115.94.156
+0 2 1 28368 1 1796263603
+/
+51.89.72.11
+0 1 1 20585 0 0
+-
+141.98.11.224
+0 2 1 28368 1 1796255021
+/
+66.249.67.34
+0 1 0 247 0 0
+-
+37.59.204.132
+0 1 1 5308 0 0
+-
+51.75.236.129
+0 1 1 1564 0 0
+-
+145.224.127.171
+0 3 0 3590 2 1796237498
+-
+51.89.69.107
+0 1 1 13343 0 0
+-
+51.89.71.149
+0 1 1 54763 0 0
+-
+202.8.43.7
+0 17 17 374891 0 0
+-
+43.132.224.159
+0 12 1 45029 1 1796175851
+-
+92.222.104.207
+0 1 1 5463 0 0
+-
+51.89.74.192
+0 1 1 28132 1 1796187492
+/
+83.136.32.140
+0 5 1 34794 1 1796260285
+/
+66.249.66.64
+0 1 1 36114 0 0
+-
+51.89.71.84
+0 1 1 8835 0 0
+-
+51.89.74.194
+0 1 1 5463 0 0
+-
+66.249.67.68
+0 2 0 6180 0 0
+-
+94.23.188.211
+0 1 1 2023 0 0
+-
+15.235.13.142
+0 3 2 56501 1 1796177531
+/
+51.68.247.209
+0 1 1 6095 0 0
+-
+51.89.83.49
+0 1 1 62663 0 0
+-
+52.167.144.180
+0 1 0 3090 0 0
+-
+35.219.243.107
+0 13 9 158005 1 1796088643
+/
+# End Of Table - sites (monthly)
+# -sites- (daily)
+66.249.66.160
+0 1 0 247 0 0
+-
+66.249.67.65
+0 1 0 3090 0 0
+-
+40.77.167.79
+0 1 0 3090 0 0
+-
+45.157.112.54
+0 1 0 227 1 1796263421
+/
+66.249.66.192
+0 1 1 81866 0 0
+-
+136.115.94.156
+0 2 1 28368 1 1796263603
+/
+83.136.32.140
+0 5 1 34794 1 1796260285
+/
+# End Of Table - sites (daily)
+# -referrers- 
+http://code-spectrum.at/
+0 2
+https://code-spectrum.at/
+0 6
+https://code-spectrum.at/impressum
+0 1
+http://code-spectrum.at/impressum
+0 1
+https://www.code-spectrum.at/
+1 16
+http://code-spectrum.at/team
+0 2
+https://lentio.shop/white-hat-directory/powerful-tiered-link-building-to-increase-trust-flow-increase-organic-visibility-and-grow-your-business-online-bf8cef.html
+0 3
+https://code-spectrum.at
+0 2
+https://code-spectrum.at/imprint
+0 1
+https://www.google.com/
+0 1
+- (Direct Request)
+0 153
+https://code-spectrum.at/about
+0 1
+http://code-spectrum.at/imprint
+0 1
+http://code-spectrum.at/about
+0 1
+https://www.code-spectrum.at/css/font-awesome.min.css
+1 1
+https://code-spectrum.at/team
+0 1
+https://code-spectrum.at/about-us
+0 1
+http://www.code-spectrum.at/
+1 1
+# End Of Table - referrers
+# -agents- 
+Mozilla/5.0
+0 2
+Jetpack/12.5; WordPress/6.1
+0 1
+RealCyber-enricher/0.2 (+internal research; contact via RealCyber operator)
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; BuiltWith/1.4; rb.gy/xprgqj 9b3c
+0 13
+Mozilla/5.0 (Windows NT 10.0; Win64; rv:143.0) Gecko/20100101 Firefox/143.0
+0 1
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+0 4
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+0 1
+Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+0 7
+Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/32.0.1667.0 Safari/537.36
+0 2
+Jetpack/12.0; WordPress/6.4
+0 2
+Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)
+0 85
+Googlebot-Image/1.0
+0 6
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+0 1
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) Chrome/116.0.19
+0 5
+Jetpack by WordPress.com (Jetpack 13.0; WordPress 6.3)
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/129.0.0.0 Safari/537.36
+0 4
+Mozilla/5.0 (compatible; at-bot/1.0; +https://crawler.labs.nic.at)
+0 5
+Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
+0 2
+Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (HTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://w
+0 3
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Safari/605.1.15
+0 2
+Chrome Privacy Preserving Prefetch Proxy
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+0 1
+Jetpack/12.1; WordPress/6.1
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+0 24
+Mozilla/5.0 (Linux; Android 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; Bytespider; spider-
+0 1
+Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Sc
+0 2
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.3
+0 2
+Mozilla/5.0 (iPhone; CPU iPhone OS 16_7_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/125.0.6422.80 Mobile/
+0 1
+Mozilla/5.0 (compatible; bildstelle-webcheck/1.0; +https://www.bildstelle.at)
+0 2
+Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Sa
+0 1
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+0 3
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Version/17.0 Safari/605.1.15
+0 1
+# End Of Table - agents
+# -search strings- 
+# End Of Table - search strings
+# -usernames- 
+# End Of Table - usernames
