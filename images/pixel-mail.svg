@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 86" shape-rendering="crispEdges">
+  <!-- A letter lifts out of an open envelope, leaving a short signal trail. -->
+  <g fill="#283d54">
+    <path d="M5 51h10v2H5zm10-9h13v2H15zm4 18h15v2H19zm-9-3h4v2h-4z"/>
+    <path d="M42 77h55v2H42zm10 3h37v1H52z" opacity=".65"/>
+  </g>
+  <g fill="#80d7e9">
+    <path d="M15 49h12v2H15zm10-9h8v2h-8zm-3 19h8v2h-8z" opacity=".7"/>
+    <path d="M110 27h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/>
+  </g>
+  <path fill="#ff7da7" d="M27 29h3v3h-3zm80 29h3v3h-3z"/>
+  <path fill="#ffd173" d="M93 5h2v3h3v2h-3v3h-2v-3h-3V8h3z"/>
+  <!-- Stepped back flap and its navy lining. -->
+  <path fill="#80d7e9" d="M34 41h5v-4h6v-4h6v-4h6v-4h6v-4h8v4h6v4h6v4h6v4h6v4h5v30H34z"/>
+  <path fill="#22364c" d="M37 43h5v-4h6v-4h6v-4h6v-4h5v-3h4v3h6v4h6v4h6v4h6v4h5v23H37z"/>
+  <!-- Letter with a folded corner, a postage stamp and lines of ink. -->
+  <path fill="#537080" d="M45 16h37v3h3v3h3v35H45z"/>
+  <path fill="#dde2d8" d="M43 14h37v3h3v3h3v35H43z"/>
+  <path fill="#9ab2b8" d="M79 14h2v3h3v3h2v2h-7z"/>
+  <path fill="#ff7da7" d="M69 22h7v8h-7z"/>
+  <path fill="#86556c" d="M71 24h3v3h-3z"/>
+  <path fill="#436077" d="M48 22h9v2h-9zm0 10h20v2H48zm0 5h27v2H48zm0 5h16v2H48z"/>
+  <!-- Side folds step in toward the bottom seam. -->
+  <path fill="#3c7286" d="M34 40h5v4h7v4h7v4h7v4h14v-4h7v-4h7v-4h7v-4h5v30h-3v3H37v-3h-3z"/>
+  <path fill="#26465d" d="M97 43h3v27h-3v3H37v-3h60z"/>
+  <path fill="#80cbd1" d="M34 40h5v4h7v4h7v4h7v3h-8v-3h-7v-4h-7v-4h-4zm61 0h5v4h-5v4h-7v4h-7v3h-7v-3h7v-4h7v-4h7z"/>
+  <path fill="#528da0" d="M38 68h6v-4h7v-4h7v-4h6v-3h6v3h6v4h7v4h7v4h6v2H38z"/>
+  <path fill="#ffd173" d="M62 52h9v2h2v6h-2v2h-9v-2h-2v-6h2z"/>
+  <path fill="#af875d" d="M64 55h5v4h-5z"/>
+</svg>
